@@ -2794,7 +2794,7 @@ wheels = [
 
 [[package]]
 name = "sdsstools"
-version = "1.9.10"
+version = "1.9.11a1"
 source = { editable = "." }
 dependencies = [
     { name = "daemonocle" },
