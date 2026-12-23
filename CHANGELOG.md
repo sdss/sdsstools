@@ -1,5 +1,12 @@
 # Changelog
 
+## Next release
+
+### 🔧 Fixed
+
+* Explicitly set `maxsplit=1` in `yanny.py` to avoid a future deprecation.
+
+
 ## 1.9.9 - 2026-10-02
 
 ### 🔥 Removed
