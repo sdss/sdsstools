@@ -6,6 +6,10 @@
 
 * Explicitly set `maxsplit=1` in `yanny.py` to avoid a future deprecation.
 
+### ⚙️ Engineering
+
+* Require `uv_build>=0.13.0` so that source distributions are built in the pax tar format, which PyPI will require for future uploads.
+
 
 ## 1.9.9 - 2026-10-02
 
