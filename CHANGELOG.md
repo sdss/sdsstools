@@ -1,6 +1,6 @@
 # Changelog
 
-## Next release
+## 1.9.10 - 2026-12-23
 
 ### 🔧 Fixed
 
